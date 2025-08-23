@@ -1,0 +1,334 @@
+<!DOCTYPE html><html lang="en" data-theme="pink">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sadaf Mansuri | Professional Portfolio</title>
+  <meta name="description" content="Portfolio of Sadaf Mansuri – BCA student & aspiring UI/UX designer. Projects: E‑commerce Website, Tic‑Tac‑Toe Game, Music Player. Languages: English, Gujarati, Hindi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #fff8fb;         /* light pink */
+      --bg-2:#ffffff;        /* white */
+      --text:#0f172a;        /* slate-900 */
+      --muted:#475569;       /* slate-600 */
+      --accent:#ec4899;      /* pink-500 */
+      --accent-2:#f472b6;    /* pink-400 */
+      --ring: rgba(236,72,153,.35);
+      --chip:#ffe4f0;        /* soft pink chip */
+      --card:#ffffff;
+      --line: color-mix(in oklab, var(--accent) 12%, #e5e7eb);
+      --shadow: 0 12px 30px rgba(236,72,153,.12), 0 2px 8px rgba(15,23,42,.06);
+      --link:#be185d;
+    }
+    [data-theme="mint"]{
+      --bg:#f4fff9;          /* very light green */
+      --bg-2:#ffffff;
+      --text:#0f172a;
+      --muted:#475569;
+      --accent:#10b981;      /* emerald-500 */
+      --accent-2:#34d399;    /* emerald-400 */
+      --ring: rgba(16,185,129,.35);
+      --chip:#eafff4;        /* mint chip */
+      --card:#ffffff;
+      --line: color-mix(in oklab, var(--accent) 12%, #e5e7eb);
+      --shadow: 0 12px 30px rgba(16,185,129,.12), 0 2px 8px rgba(15,23,42,.06);
+      --link:#065f46;        
+    }*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0; font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  color:var(--text); background:linear-gradient(180deg, var(--bg), var(--bg-2) 50%);
+  line-height:1.65; letter-spacing:.2px;
+  scroll-behavior:smooth;
+}
+.container{max-width:1100px; margin:0 auto; padding:0 20px}
+
+/* Header */
+header{position:sticky; top:0; z-index:50; backdrop-filter:saturate(180%) blur(8px); background:color-mix(in oklab, var(--bg) 88%, white 12%); border-bottom:1px solid var(--line)}
+.nav{display:flex; align-items:center; justify-content:space-between; height:68px}
+.brand{display:flex; align-items:center; gap:12px; font-weight:800; letter-spacing:.4px}
+.logo{width:36px; height:36px; border-radius:10px; display:grid; place-items:center; background:var(--accent); color:#fff; box-shadow:var(--shadow); font-size:18px}
+.nav a{color:var(--text); text-decoration:none; font-weight:600; opacity:.85}
+.nav a:hover{opacity:1}
+.nav-links{display:flex; gap:18px}
+.theme-switch{display:flex; gap:6px; align-items:center}
+.switch{border:1px solid var(--line); background:var(--card); padding:6px; border-radius:999px; display:flex; gap:6px; box-shadow:var(--shadow)}
+.switch button{border:0; padding:8px 12px; border-radius:999px; background:transparent; font-weight:600; cursor:pointer}
+.switch button.active{background:var(--accent); color:#fff}
+
+/* Hero */
+.hero{padding:64px 0 28px}
+.hero-inner{display:grid; grid-template-columns:1.2fr .8fr; gap:28px; align-items:center}
+.badge{display:inline-block; padding:6px 10px; background:var(--chip); border:1px solid var(--line); border-radius:999px; font-weight:600; font-size:13px}
+h1{font-size:40px; line-height:1.15; margin:14px 0 10px}
+.sub{font-size:18px; color:var(--muted); margin:0 0 18px}
+.cta{display:flex; gap:12px; flex-wrap:wrap; margin-top:8px}
+.btn{display:inline-flex; align-items:center; gap:10px; border:1px solid var(--line); background:var(--card); padding:10px 14px; border-radius:12px; font-weight:700; text-decoration:none; color:var(--text); box-shadow:var(--shadow)}
+.btn.primary{background:var(--accent); color:#fff; border-color:transparent}
+.btn:hover{transform:translateY(-1px)}
+.card{background:var(--card); border:1px solid var(--line); border-radius:16px; box-shadow:var(--shadow)}
+
+/* Sections */
+section{padding:36px 0}
+.sec-head{display:flex; align-items:center; justify-content:space-between; margin-bottom:16px}
+.sec-head h2{margin:0; font-size:26px}
+.grid{display:grid; gap:16px}
+.grid.cols-2{grid-template-columns:repeat(2, 1fr)}
+.grid.cols-3{grid-template-columns:repeat(3, 1fr)}
+
+/* About */
+.about p{margin:0}
+
+/* Chips */
+.chips{display:flex; gap:10px; flex-wrap:wrap}
+.chip{padding:8px 12px; background:var(--chip); border:1px solid var(--line); border-radius:999px; font-weight:600}
+
+/* Projects */
+.project{padding:18px; display:flex; flex-direction:column; gap:10px}
+.project h3{margin:0 0 2px}
+.project small{color:var(--muted)}
+.p-actions{display:flex; gap:10px; flex-wrap:wrap}
+
+/* Contact */
+.contact-item{display:flex; align-items:center; gap:12px}
+
+/* Footer */
+footer{padding:28px 0 56px; color:var(--muted); text-align:center}
+
+/* Responsive */
+@media (max-width: 860px){
+  .hero-inner{grid-template-columns:1fr}
+}
+
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">SM</div>
+      <span>Sadaf Mansuri</span>
+    </div>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="theme-switch" aria-label="Theme">
+      <div class="switch" role="tablist" aria-label="Theme switcher">
+        <button id="pinkBtn" class="active" role="tab" aria-selected="true" aria-controls="theme-pink">Pink</button>
+        <button id="mintBtn" role="tab" aria-selected="false" aria-controls="theme-mint">Mint</button>
+      </div>
+    </div>
+  </div>
+</header><main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="badge">BCA (3rd Year) • Aspiring UI/UX Designer</span>
+        <h1>Hello, I'm <span style="color:var(--accent)">Sadaf Mansuri</span>.</h1>
+        <p class="sub">I design and build clean, user‑friendly experiences. I enjoy crafting interfaces and developing projects that solve real problems with simple, elegant design.</p>
+        <div class="cta">
+          <a class="btn primary" href="#projects">View Portfolio</a>
+          <a class="btn" href="#contact">Contact Me</a>
+          <!-- Replace resume.pdf with your actual file name once uploaded to the repo -->
+          <a class="btn" href="resume.pdf" download>Download Résumé</a>
+        </div>
+      </div>
+      <div class="card" style="padding:18px">
+        <h3 style="margin:0 0 8px">Quick Info</h3>
+        <div class="grid cols-2">
+          <div>
+            <small class="muted">Languages</small>
+            <div class="chips" style="margin-top:6px">
+              <span class="chip" title="English">English</span>
+              <span class="chip" title="Gujarati">Gujarati</span>
+              <span class="chip" title="Hindi">Hindi</span>
+            </div>
+          </div>
+          <div>
+            <small class="muted">Focus</small>
+            <div class="chips" style="margin-top:6px">
+              <span class="chip">UI/UX</span>
+              <span class="chip">Frontend</span>
+              <span class="chip">Responsive Web</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>  <!-- ABOUT -->  <section id="about" class="about">
+    <div class="container">
+      <div class="sec-head">
+        <h2>About Me</h2>
+      </div>
+      <div class="card" style="padding:18px">
+        <p>I'm a BCA student at SVGU College with a passion for UI/UX design and front‑end development. I enjoy turning ideas into usable products, focusing on clean layouts, typography, and smooth interactions. My academic work and side projects help me build a strong foundation in design systems and modern web technologies.</p>
+        <p style="margin-top:10px">Beyond coding, I love designing, listening to music, and doing creative crafts — these hobbies inspire my design thinking and attention to detail.</p>
+      </div><div style="height:12px"></div>
+
+  <div class="grid cols-2">
+    <div class="card" style="padding:18px">
+      <h3 style="margin:0 0 8px">Interests</h3>
+      <div class="chips">
+        <span class="chip">Product Design</span>
+        <span class="chip">Wireframing</span>
+        <span class="chip">Prototyping</span>
+        <span class="chip">Accessibility</span>
+        <span class="chip">Frontend Dev</span>
+      </div>
+    </div>
+    <div class="card" style="padding:18px">
+      <h3 style="margin:0 0 8px">Skills</h3>
+      <div class="chips">
+        <span class="chip">HTML5</span>
+        <span class="chip">CSS3</span>
+        <span class="chip">JavaScript</span>
+        <span class="chip">C# / ASP.NET (Basics)</span>
+        <span class="chip">Git & GitHub</span>
+        <span class="chip">UI/UX Basics</span>
+        <span class="chip">Responsive Design</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+  </section>  <!-- PROJECTS -->  <section id="projects">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Portfolio</h2>
+        <a class="btn" href="https://github.com/your-username" target="_blank" rel="noreferrer">Visit my GitHub</a>
+      </div><div class="grid cols-3">
+    <!-- Project 1: E‑commerce Website -->
+    <article class="card project">
+      <div>
+        <h3>E‑commerce Website</h3>
+        <small>Shopping cart • Product listing • Checkout UI</small>
+      </div>
+      <p>A responsive online store prototype with clean product cards, add‑to‑cart flow, and an order summary. Focus on clear typography and easy navigation.</p>
+      <div class="p-actions">
+        <a class="btn primary" href="#" target="_blank" rel="noreferrer">Live Demo</a>
+        <a class="btn" href="#" target="_blank" rel="noreferrer">Source Code</a>
+      </div>
+    </article>
+
+    <!-- Project 2: Tic‑Tac‑Toe Game -->
+    <article class="card project">
+      <div>
+        <h3>Tic‑Tac‑Toe Game</h3>
+        <small>2‑player • Win detection • Reset</small>
+      </div>
+      <p>A simple, polished browser game built with HTML, CSS, and JavaScript. Includes hover states, winning highlights, and a reset button.</p>
+      <div class="p-actions">
+        <a class="btn primary" href="#" target="_blank" rel="noreferrer">Live Demo</a>
+        <a class="btn" href="#" target="_blank" rel="noreferrer">Source Code</a>
+      </div>
+    </article>
+
+    <!-- Project 3: Music Player -->
+    <article class="card project">
+      <div>
+        <h3>Music Player</h3>
+        <small>Play/Pause • Seek • Playlist UI</small>
+      </div>
+      <p>A lightweight web music player with a neat playlist panel and media controls. Designed for smooth interactions and an aesthetic layout.</p>
+      <div class="p-actions">
+        <a class="btn primary" href="#" target="_blank" rel="noreferrer">Live Demo</a>
+        <a class="btn" href="#" target="_blank" rel="noreferrer">Source Code</a>
+      </div>
+    </article>
+  </div>
+</div>
+
+  </section>  <!-- SKILLS (detailed) -->  <section id="skills">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Technical Snapshot</h2>
+      </div>
+      <div class="grid cols-3">
+        <div class="card" style="padding:18px">
+          <h3 style="margin:0 0 8px">Frontend</h3>
+          <ul>
+            <li>Semantic HTML, modern CSS (Flexbox/Grid)</li>
+            <li>JavaScript (ES6+), basic DOM manipulation</li>
+            <li>Responsive, mobile‑first design</li>
+          </ul>
+        </div>
+        <div class="card" style="padding:18px">
+          <h3 style="margin:0 0 8px">Design</h3>
+          <ul>
+            <li>Wireframes & simple prototypes</li>
+            <li>Component‑based layouts & design systems</li>
+            <li>Accessibility & usability mindset</li>
+          </ul>
+        </div>
+        <div class="card" style="padding:18px">
+          <h3 style="margin:0 0 8px">Tools</h3>
+          <ul>
+            <li>Git & GitHub</li>
+            <li>VS Code / Figma (basics)</li>
+            <li>Chrome DevTools</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>  <!-- CONTACT -->  <section id="contact">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Contact</h2>
+      </div>
+      <div class="card" style="padding:18px">
+        <div class="grid cols-2">
+          <div class="contact-item">
+            <!-- Replace with your real email -->
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2zm0 0 8 6 8-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <a class="btn" href="mailto:youremail@example.com">youremail@example.com</a>
+          </div>
+          <div class="contact-item">
+            <!-- Replace with your real LinkedIn URL -->
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v6h-4v-6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v6h-4v-6a6 6 0 0 1 6-6z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="2" y="9" width="4" height="11" rx="1" stroke="currentColor" stroke-width="1.6"/><circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="1.6"/></svg>
+            <a class="btn" href="https://www.linkedin.com/in/your-username" target="_blank" rel="noreferrer">LinkedIn</a>
+          </div>
+        </div>
+        <p style="margin-top:12px; color:var(--muted)">Feel free to email me or connect on LinkedIn. I'm open to internships, collaborations, and UI/UX projects.</p>
+      </div>
+    </div>
+  </section>
+</main><footer>
+  <div class="container">
+    <div>© <span id="year"></span> Sadaf Mansuri • Built with ❤ using HTML & CSS</div>
+  </div>
+</footer><button id="toTop" title="Back to top" aria-label="Back to top" style="position:fixed; right:18px; bottom:18px; border:1px solid var(--line); background:var(--card); padding:10px 12px; border-radius:999px; box-shadow:var(--shadow); cursor:pointer">↑</button>
+
+<script>
+  // Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Back to top
+  const toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
+
+  // Theme switcher (Pink <-> Mint)
+  const pinkBtn = document.getElementById('pinkBtn');
+  const mintBtn = document.getElementById('mintBtn');
+
+  function setTheme(theme){
+    document.documentElement.setAttribute('data-theme', theme);
+    localStorage.setItem('theme', theme);
+    pinkBtn.classList.toggle('active', theme === 'pink');
+    mintBtn.classList.toggle('active', theme === 'mint');
+    pinkBtn.setAttribute('aria-selected', theme === 'pink');
+    mintBtn.setAttribute('aria-selected', theme === 'mint');
+  }
+
+  const saved = localStorage.getItem('theme');
+  if(saved === 'mint') setTheme('mint');
+
+  pinkBtn.addEventListener('click', () => setTheme('pink'));
+  mintBtn.addEventListener('click', () => setTheme('mint'));
+</script>
+</html>
